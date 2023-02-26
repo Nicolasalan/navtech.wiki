@@ -6,6 +6,3 @@
 * URDF
 * XACRO
 * DAE
-
-## Tipo do material
-...
