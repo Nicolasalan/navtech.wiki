@@ -8,8 +8,12 @@
 
 ## Framework
 
-## Controle
+## Control
 
-## Navegação
+## Navigation
 
-## Inteligência artificial
+## Deep Learning
+
+## Web Interface
+
+## Software version control
