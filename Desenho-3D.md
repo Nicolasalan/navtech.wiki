@@ -1,1 +1,11 @@
-## Design 3D 
+## Software Inventor 
+
+## Formatos
+* DXF
+* STL
+* URDF
+* XACRO
+* DAE
+
+## Tipo do material
+...
