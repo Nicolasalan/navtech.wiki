@@ -8,3 +8,11 @@
 * DAE
 
 ## Montagem do robô
+
+## Cálculos e equações
+
+* Cálculos estruturais: 
+* Cinemáticos: 
+* Dinâmicos do robô: 
+* Equações cinemáticas:
+* Dinâmicas de navegação: 
