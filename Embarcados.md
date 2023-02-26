@@ -12,7 +12,35 @@
 
 * **Inputs**
 
+**Modelo:**
+
+**Marca:**
+
+**Preços:**
+
+**Características técnicas:**
+
+* Tensão:
+* Corrente: 
+* Precisão:
+* Intervalo:
+* Medição:
+
 ### Arduino Nano
+
+**Modelo:**
+
+**Marca:**
+
+**Preços:**
+
+**Características técnicas:**
+
+* Tensão:
+* Corrente: 
+* Precisão:
+* Intervalo:
+* Medição:
 
 * ## PCBs
 
@@ -22,8 +50,50 @@
 
 ### Circuitos de potência
 
+**Modelo:**
+
+**Marca:**
+
+**Preços:**
+
+**Características técnicas:**
+
+* Tensão:
+* Corrente: 
+* Precisão:
+* Intervalo:
+* Medição:
+
 ### Drivers de motores
 
+**Modelo:**
+
+**Marca:**
+
+**Preços:**
+
+**Características técnicas:**
+
+* Tensão:
+* Corrente: 
+* Precisão:
+* Intervalo:
+* Medição:
+
 ### Placas e conversores de comunicação
+
+**Modelo:**
+
+**Marca:**
+
+**Preços:**
+
+**Características técnicas:**
+
+* Tensão:
+* Corrente: 
+* Precisão:
+* Intervalo:
+* Medição:
 
 ### Diagrama esquematico
