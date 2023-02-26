@@ -1,3 +1,7 @@
-## Problema
+## Detalhes do Problema
 
-## Solução
+## Trabalhos Relacionados
+
+## Soluções Inovadoras
+
+## Definição do Problema 
