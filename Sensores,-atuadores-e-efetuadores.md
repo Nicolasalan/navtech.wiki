@@ -44,7 +44,7 @@
 ## Atuadores
 
 ### 2x12V DC Motors w/ encoders
-**Algoritmos:** Opencv, Dlib, Pytorch, CNN
+**Algoritmos:** Odom
 
 **Modelo:** 2x12V DC Motors w/ encoders
 
