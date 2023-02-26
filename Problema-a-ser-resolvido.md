@@ -4,4 +4,4 @@
 
 ## Soluções Inovadoras
 
-## Definição do Problema 
+## Definição da resolução 
