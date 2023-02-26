@@ -1,5 +1,0 @@
-## Controle
-
-## Navegação
-
-## Inteligência artificial
