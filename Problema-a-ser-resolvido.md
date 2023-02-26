@@ -1,7 +1,9 @@
-## Detalhes do Problema
+* ## Detalhes do Problema
 
-## Trabalhos Relacionados
+* ## Trabalhos Relacionados
 
-## Soluções Inovadoras
+* ## Soluções Inovadoras
 
-## Definição da resolução 
+* ## Definição da resolução 
+
+* ## Empresas de tecnologia
