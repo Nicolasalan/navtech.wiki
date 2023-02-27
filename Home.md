@@ -1,4 +1,9 @@
 * ## Detalhes do Problema
+Foi pedido por um hospital de São Bernardo do Campo, um robô para auxiliar na entrega de alimentos e remedios para seus pacientes.
+	Foi requerido da seguinte maneira pelos clientes: “Preciso de um robô que possa trabalhar no hospital entregando alimentos e remédios para os pacientes. Ele deverá entregar as refeições e remédios corretamente a cada paciente, porque cada paciente possuí diferentes restrições alimentares e medicações prescrita pelo médico”
+	Para isso ele deverá reconhecer o ambiente e saber a localização de cada quarto, para seu respectivo paciente. Além disso ele possuirá reconhecimento facial para que o medicamento designado para um especifico paciente, não seja entregue para outro paciente.
+	Ele possuirá dois pares de rodas omnidirecionais para que não aja nenhuma limitação em seus movimentos.
+	E toda a comunicação paciente-robô será feita por interface web, para que o paciente receba todas as informações necessarias sobre o que está recebendo.
 
 * ## Trabalhos Relacionados
 
