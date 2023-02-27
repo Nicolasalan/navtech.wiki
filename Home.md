@@ -6,7 +6,7 @@ Foi pedido por um hospital de São Bernardo do Campo, um robô para auxiliar na 
 	E toda a comunicação paciente-robô será feita por interface web, para que o paciente receba todas as informações necessarias sobre o que está recebendo.
 
 * ## Trabalhos Relacionados
-https://kimbring2.github.io/2020/10/08/deepsoccer.html
+[Deepsoccer](https://kimbring2.github.io/2020/10/08/deepsoccer.html)
 
 * ## Soluções Inovadoras
 
