@@ -7,6 +7,7 @@ Foi pedido por um hospital de São Bernardo do Campo, um robô para auxiliar na 
 
 * ## Trabalhos Relacionados
 [Deepsoccer](https://kimbring2.github.io/2020/10/08/deepsoccer.html)
+[TIAgo](https://blog.pal-robotics.com/tiago-delivery-impact-hospitals-covid19/)
 
 * ## Soluções Inovadoras
 
