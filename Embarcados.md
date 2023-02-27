@@ -44,7 +44,7 @@
 
 * ## PCBs
 
-### Placa eletrônica de circuitos necessários
+### Placa eletrônica de circuitos necessários Eagle
 
 * ## Circuito diagrama
 
